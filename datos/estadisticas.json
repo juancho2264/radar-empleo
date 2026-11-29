@@ -1,7 +1,7 @@
 {
  "ultimo_resumen": "2026-11-28",
  "ultimo_semanal": "2026-W47",
- "ultima_busqueda": "2026-11-28T22:35-03:00",
+ "ultima_busqueda": "2026-11-29T15:14-03:00",
  "dias": {
   "2026-11-14": {
    "corridas": 2,
@@ -107,6 +107,13 @@
    "utiles": 0,
    "de_mail": 0,
    "errores": 0
+  },
+  "2026-11-29": {
+   "corridas": 1,
+   "revisadas": 1,
+   "utiles": 1,
+   "de_mail": 1,
+   "errores": 0
   }
  },
  "semanas": {
@@ -119,7 +126,7 @@
    "tecnologias": {}
   },
   "2026-W48": {
-   "ofertas": 3,
+   "ofertas": 4,
    "tecnologias": {
     "git": 2,
     "css": 1,
@@ -142,7 +149,8 @@
     "aws": 1,
     "testing": 1,
     "scrum": 1,
-    "jira": 1
+    "jira": 1,
+    "java": 1
    }
   }
  }
