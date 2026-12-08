@@ -1,7 +1,7 @@
 {
  "ultimo_resumen": "2026-12-07",
  "ultimo_semanal": "2026-W49",
- "ultima_busqueda": "2026-12-07T20:13-03:00",
+ "ultima_busqueda": "2026-12-08T17:49-03:00",
  "dias": {
   "2026-11-14": {
    "corridas": 2,
@@ -167,6 +167,13 @@
   "2026-12-07": {
    "corridas": 1,
    "revisadas": 11,
+   "utiles": 0,
+   "de_mail": 0,
+   "errores": 0
+  },
+  "2026-12-08": {
+   "corridas": 1,
+   "revisadas": 0,
    "utiles": 0,
    "de_mail": 0,
    "errores": 0
