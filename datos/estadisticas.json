@@ -1,7 +1,7 @@
 {
  "ultimo_resumen": "2026-12-07",
  "ultimo_semanal": "2026-W49",
- "ultima_busqueda": "2026-12-09T18:38-03:00",
+ "ultima_busqueda": "2026-12-11T19:21-03:00",
  "dias": {
   "2026-11-14": {
    "corridas": 2,
@@ -184,6 +184,13 @@
    "utiles": 0,
    "de_mail": 0,
    "errores": 0
+  },
+  "2026-12-11": {
+   "corridas": 1,
+   "revisadas": 12,
+   "utiles": 0,
+   "de_mail": 0,
+   "errores": 0
   }
  },
  "semanas": {
@@ -230,14 +237,14 @@
    }
   },
   "2026-W50": {
-   "ofertas": 2,
+   "ofertas": 4,
    "tecnologias": {
-    "sql": 1,
+    "sql": 3,
     "github": 2,
     "typescript": 1,
     "azure": 1,
     "ci/cd": 1,
-    "python": 1,
+    "python": 3,
     "react": 1,
     "github actions": 1,
     "git": 1,
@@ -245,7 +252,9 @@
     ".net": 1,
     "node": 1,
     "fastapi": 1,
-    "playwright": 1
+    "playwright": 1,
+    "api rest": 1,
+    "scrum": 1
    }
   }
  }
