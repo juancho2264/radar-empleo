@@ -1,22 +1,8 @@
 {
  "ultimo_resumen": "2026-12-07",
  "ultimo_semanal": "2026-W49",
- "ultima_busqueda": "2026-12-13T17:17-03:00",
+ "ultima_busqueda": "2026-12-16T11:49-03:00",
  "dias": {
-  "2026-11-14": {
-   "corridas": 2,
-   "revisadas": 6,
-   "utiles": 0,
-   "de_mail": 6,
-   "errores": 0
-  },
-  "2026-11-15": {
-   "corridas": 3,
-   "revisadas": 12,
-   "utiles": 6,
-   "de_mail": 11,
-   "errores": 0
-  },
   "2026-11-16": {
    "corridas": 2,
    "revisadas": 7,
@@ -205,6 +191,13 @@
    "utiles": 0,
    "de_mail": 4,
    "errores": 0
+  },
+  "2026-12-16": {
+   "corridas": 1,
+   "revisadas": 23,
+   "utiles": 1,
+   "de_mail": 1,
+   "errores": 0
   }
  },
  "semanas": {
@@ -269,6 +262,15 @@
     "playwright": 1,
     "api rest": 1,
     "scrum": 1
+   }
+  },
+  "2026-W51": {
+   "ofertas": 2,
+   "tecnologias": {
+    "jira": 1,
+    "mysql": 1,
+    "java": 1,
+    "oracle": 1
    }
   }
  }
