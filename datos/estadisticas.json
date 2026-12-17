@@ -1,7 +1,7 @@
 {
  "ultimo_resumen": "2026-12-07",
  "ultimo_semanal": "2026-W49",
- "ultima_busqueda": "2026-12-17T13:54-03:00",
+ "ultima_busqueda": "2026-12-17T18:28-03:00",
  "dias": {
   "2026-11-17": {
    "corridas": 3,
@@ -193,9 +193,9 @@
    "errores": 0
   },
   "2026-12-17": {
-   "corridas": 1,
-   "revisadas": 2,
-   "utiles": 0,
+   "corridas": 2,
+   "revisadas": 6,
+   "utiles": 1,
    "de_mail": 0,
    "errores": 0
   }
@@ -265,12 +265,32 @@
    }
   },
   "2026-W51": {
-   "ofertas": 2,
+   "ofertas": 4,
    "tecnologias": {
     "jira": 1,
-    "mysql": 1,
+    "mysql": 2,
     "java": 1,
-    "oracle": 1
+    "oracle": 1,
+    "react": 1,
+    "django": 1,
+    "python": 2,
+    "html": 1,
+    "css": 1,
+    "postgresql": 1,
+    "google cloud": 2,
+    "sql": 1,
+    "typescript": 1,
+    "javascript": 1,
+    "nestjs": 1,
+    "git": 1,
+    "kubernetes": 1,
+    "github actions": 1,
+    "mongodb": 1,
+    "docker": 1,
+    "azure": 1,
+    "github": 1,
+    "ci/cd": 1,
+    "redis": 1
    }
   }
  }
