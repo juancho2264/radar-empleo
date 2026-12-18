@@ -1,7 +1,7 @@
 {
- "ultimo_resumen": "2026-12-17",
+ "ultimo_resumen": "2026-12-18",
  "ultimo_semanal": "2026-W49",
- "ultima_busqueda": "2026-12-18T16:14-03:00",
+ "ultima_busqueda": "2026-12-18T20:02-03:00",
  "dias": {
   "2026-11-18": {
    "corridas": 2,
@@ -193,8 +193,8 @@
    "errores": 0
   },
   "2026-12-18": {
-   "corridas": 2,
-   "revisadas": 4,
+   "corridas": 3,
+   "revisadas": 9,
    "utiles": 0,
    "de_mail": 3,
    "errores": 1
@@ -265,33 +265,36 @@
    }
   },
   "2026-W51": {
-   "ofertas": 5,
+   "ofertas": 7,
    "tecnologias": {
     "jira": 1,
     "mysql": 2,
     "java": 1,
     "oracle": 1,
-    "react": 1,
+    "react": 2,
     "django": 1,
-    "python": 2,
+    "python": 4,
     "html": 1,
     "css": 1,
-    "postgresql": 1,
-    "google cloud": 2,
+    "postgresql": 2,
+    "google cloud": 3,
     "sql": 1,
     "typescript": 1,
-    "javascript": 1,
+    "javascript": 2,
     "nestjs": 1,
-    "git": 1,
+    "git": 3,
     "kubernetes": 1,
     "github actions": 1,
     "mongodb": 1,
-    "docker": 1,
-    "azure": 1,
+    "docker": 2,
+    "azure": 2,
     "github": 1,
     "ci/cd": 1,
     "redis": 1,
-    ".net": 1
+    ".net": 1,
+    "linux": 2,
+    "api rest": 1,
+    "aws": 1
    }
   }
  }
