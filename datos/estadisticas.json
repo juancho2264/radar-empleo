@@ -1,15 +1,8 @@
 {
  "ultimo_resumen": "2026-12-17",
  "ultimo_semanal": "2026-W49",
- "ultima_busqueda": "2026-12-17T21:58-03:00",
+ "ultima_busqueda": "2026-12-18T11:20-03:00",
  "dias": {
-  "2026-11-17": {
-   "corridas": 3,
-   "revisadas": 9,
-   "utiles": 0,
-   "de_mail": 0,
-   "errores": 0
-  },
   "2026-11-18": {
    "corridas": 2,
    "revisadas": 4,
@@ -198,6 +191,13 @@
    "utiles": 1,
    "de_mail": 0,
    "errores": 0
+  },
+  "2026-12-18": {
+   "corridas": 1,
+   "revisadas": 2,
+   "utiles": 0,
+   "de_mail": 1,
+   "errores": 0
   }
  },
  "semanas": {
@@ -265,7 +265,7 @@
    }
   },
   "2026-W51": {
-   "ofertas": 4,
+   "ofertas": 5,
    "tecnologias": {
     "jira": 1,
     "mysql": 2,
@@ -290,7 +290,8 @@
     "azure": 1,
     "github": 1,
     "ci/cd": 1,
-    "redis": 1
+    "redis": 1,
+    ".net": 1
    }
   }
  }
