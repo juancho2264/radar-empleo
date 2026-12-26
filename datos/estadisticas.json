@@ -1,15 +1,8 @@
 {
  "ultimo_resumen": "2026-12-25",
  "ultimo_semanal": "2026-W51",
- "ultima_busqueda": "2026-12-25T22:41-03:00",
+ "ultima_busqueda": "2026-12-26T12:51-03:00",
  "dias": {
-  "2026-11-25": {
-   "corridas": 2,
-   "revisadas": 9,
-   "utiles": 0,
-   "de_mail": 0,
-   "errores": 0
-  },
   "2026-11-26": {
    "corridas": 2,
    "revisadas": 6,
@@ -195,6 +188,13 @@
   "2026-12-25": {
    "corridas": 3,
    "revisadas": 4,
+   "utiles": 0,
+   "de_mail": 0,
+   "errores": 0
+  },
+  "2026-12-26": {
+   "corridas": 1,
+   "revisadas": 0,
    "utiles": 0,
    "de_mail": 0,
    "errores": 0
