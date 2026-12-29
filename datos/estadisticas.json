@@ -1,7 +1,7 @@
 {
  "ultimo_resumen": "2026-12-27",
  "ultimo_semanal": "2026-W52",
- "ultima_busqueda": "2026-12-29T10:55-03:00",
+ "ultima_busqueda": "2026-12-29T18:30-03:00",
  "dias": {
   "2026-11-29": {
    "corridas": 2,
@@ -193,10 +193,10 @@
    "errores": 0
   },
   "2026-12-29": {
-   "corridas": 1,
-   "revisadas": 2,
-   "utiles": 0,
-   "de_mail": 1,
+   "corridas": 2,
+   "revisadas": 8,
+   "utiles": 1,
+   "de_mail": 2,
    "errores": 0
   }
  },
@@ -310,8 +310,16 @@
    }
   },
   "2026-W53": {
-   "ofertas": 0,
-   "tecnologias": {}
+   "ofertas": 2,
+   "tecnologias": {
+    "python": 1,
+    "git": 1,
+    "api rest": 1,
+    "testing": 1,
+    "spring boot": 1,
+    "typescript": 1,
+    "java": 2
+   }
   }
  }
 }
